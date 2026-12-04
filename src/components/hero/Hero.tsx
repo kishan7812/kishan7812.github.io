@@ -95,6 +95,15 @@ export function Hero() {
               </span>
             </button>
 
+            <a
+              href="https://chat.kishanm.me"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-3 rounded-md font-semibold text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors shadow-sm inline-flex items-center gap-2"
+            >
+              <span>Live 1:1 Chat</span>
+            </a>
+
             <Link
               href="/contact"
               className="px-5 py-3 rounded-md font-semibold text-sm text-[#111827] bg-white hover:bg-gray-100 border border-gray-300 transition-colors shadow-sm"
