@@ -287,6 +287,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <head>
+        <link rel="icon" type="image/png" href="/favicon.png" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         {/* Agent Discovery & RFC 8288 / 9727 / ARD / MCP Link Relations */}
         <link rel="api-catalog" href="/.well-known/api-catalog" type="application/linkset+json" />
