@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { personalInfo } from "@/data/content";
 import { GithubIcon, LinkedinIcon } from "@/components/icons/SocialIcons";
-import { Mail, FileText, MapPin, Clock } from "lucide-react";
+import { Mail, FileText, MapPin, Clock, MessageSquare } from "lucide-react";
 
 export function Hero() {
   return (
@@ -99,7 +99,7 @@ export function Hero() {
               href="https://chat.kishanm.me"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-3 rounded-md font-semibold text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors shadow-sm inline-flex items-center gap-2"
+              className="hidden md:inline-flex px-5 py-3 rounded-md font-semibold text-sm text-white bg-blue-600 hover:bg-blue-700 transition-colors shadow-sm items-center gap-2"
             >
               <span>Live 1:1 Chat</span>
             </a>
@@ -127,6 +127,18 @@ export function Hero() {
           </div>
         </div>
       </div>
+
+      {/* Mobile Floating Live 1:1 Chat Button (bottom-right) */}
+      <a
+        href="https://chat.kishanm.me"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Live 1:1 Chat"
+        className="md:hidden fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full font-bold text-xs text-white bg-blue-600 hover:bg-blue-700 shadow-lg shadow-blue-600/30 transition-transform active:scale-95"
+      >
+        <MessageSquare className="w-4 h-4" />
+        <span>Live 1:1 Chat</span>
+      </a>
     </section>
   );
 }
